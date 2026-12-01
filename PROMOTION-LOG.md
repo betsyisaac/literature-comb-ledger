@@ -7,6 +7,25 @@ complete result, not a gap.
 
 ---
 
+## 2026-12-01 (session b8191d85)
+
+Consistency: leads/ == leads.csv == Sheet, OK (ref 1b587ff3fde7; counts
+lead_files=15, leads_csv=15, sheet=15; docs_leads_json=14 is the derived
+site-build artefact).
+
+No open PRs gating. Upstream fetch timed out twice before succeeding on a
+third try with an extended low-speed window; noting here in case the
+pattern recurs, but not escalating — one bad connection is not news.
+Read 1 contributor ledger (`bambamramfan/surviving.md`). Upstream
+unchanged since last run (still at d22cfa4c). 0 new / 0 renamed /
+0 changed / 0 vanished.
+
+Comment feed: 3 threads total, 0 new, 0 updated. No action.
+
+Nothing new today. Bookkeeping-only commit with heartbeat.
+
+---
+
 ## 2026-11-30 (session 80789729)
 
 Consistency: leads/ == leads.csv == Sheet, OK (ref bb5567251793; counts
