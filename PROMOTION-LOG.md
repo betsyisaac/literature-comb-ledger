@@ -768,3 +768,8 @@ new rule exists to prevent; the retraction propagation worked as
 designed.
 
 Needs Betsy: none.
+
+## 2026-12-03 (session 77879957)
+Consistency: leads/ == leads.csv == Sheet, OK (docs_leads_json 14 vs 15 files, check passed).
+Upstream: bambamramfan ledger read; 0 new / 0 renamed / 0 changed / 0 vanished. Comments: 3 threads, none new or updated. Nothing new today.
+Needs Sam: nothing.
