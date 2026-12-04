@@ -773,3 +773,8 @@ Needs Betsy: none.
 Consistency: leads/ == leads.csv == Sheet, OK (docs_leads_json 14 vs 15 files, check passed).
 Upstream: bambamramfan ledger read; 0 new / 0 renamed / 0 changed / 0 vanished. Comments: 3 threads, none new or updated. Nothing new today.
 Needs Sam: nothing.
+
+## 2026-12-04 (session 211d875c)
+Consistency: leads/ == leads.csv == Sheet, OK (15/15/15; docs/leads.json 14, derived page, not compared by check).
+Upstream: 0 new / 0 renamed / 0 changed / 0 vanished. Comments: 0 new, 0 updated. Nothing to do.
+Needs Sam: nothing.
