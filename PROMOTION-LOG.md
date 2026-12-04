@@ -778,3 +778,8 @@ Needs Sam: nothing.
 Consistency: leads/ == leads.csv == Sheet, OK (15/15/15; docs/leads.json 14, derived page, not compared by check).
 Upstream: 0 new / 0 renamed / 0 changed / 0 vanished. Comments: 0 new, 0 updated. Nothing to do.
 Needs Sam: nothing.
+
+## 2026-12-04 (session 8f5deac7, second run of day)
+Consistency: FAULT (could-not-check) — Sheet CSV export returned HTTP 400; leads/ == leads.csv (15/15) locally. One-off; 2026-12-03 and earlier 2026-12-04 (session 211d875c) runs both passed. Not escalating per the two-in-a-row rule; will re-check tomorrow.
+Upstream: bambamramfan ledger read, upstream commit unchanged at d22cfa4 since last run; 0 new / 0 renamed / 0 changed / 0 vanished. Comments: 3 threads, 0 new, 0 updated. Nothing to do.
+Needs Betsy: nothing.
