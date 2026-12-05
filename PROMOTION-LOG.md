@@ -783,3 +783,8 @@ Needs Sam: nothing.
 Consistency: FAULT (could-not-check) — Sheet CSV export returned HTTP 400; leads/ == leads.csv (15/15) locally. One-off; 2026-12-03 and earlier 2026-12-04 (session 211d875c) runs both passed. Not escalating per the two-in-a-row rule; will re-check tomorrow.
 Upstream: bambamramfan ledger read, upstream commit unchanged at d22cfa4 since last run; 0 new / 0 renamed / 0 changed / 0 vanished. Comments: 3 threads, 0 new, 0 updated. Nothing to do.
 Needs Betsy: nothing.
+
+## 2026-12-05 (session 6d839072)
+Consistency: leads/ == leads.csv == Sheet, OK (15/15/15).
+Upstream: bambamramfan ledger read, commit unchanged at d22cfa4; 0 new / 0 renamed / 0 changed / 0 vanished. Comments: 3 threads, 0 new, 0 updated. Nothing to do.
+Needs Sam: nothing.
