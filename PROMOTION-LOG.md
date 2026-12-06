@@ -788,3 +788,7 @@ Needs Betsy: nothing.
 Consistency: leads/ == leads.csv == Sheet, OK (15/15/15).
 Upstream: bambamramfan ledger read, commit unchanged at d22cfa4; 0 new / 0 renamed / 0 changed / 0 vanished. Comments: 3 threads, 0 new, 0 updated. Nothing to do.
 Needs Sam: nothing.
+
+## 2026-12-06 (session e17ffa52)
+Consistency: leads/ == leads.csv == Sheet, OK (docs/leads.json was 14 vs 15 at check time; CI rebuild had just landed on pull; not flagged by the check).
+Ledgers read: bambamramfan. New 0 / renamed 0 / changed 0 / vanished 0. Comment threads: 3 total, none new or updated. Nothing new today.
