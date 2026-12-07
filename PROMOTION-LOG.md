@@ -808,3 +808,8 @@ Needs Sam: nothing.
 ## 2026-12-06 (session e17ffa52)
 Consistency: leads/ == leads.csv == Sheet, OK (docs/leads.json was 14 vs 15 at check time; CI rebuild had just landed on pull; not flagged by the check).
 Ledgers read: bambamramfan. New 0 / renamed 0 / changed 0 / vanished 0. Comment threads: 3 total, none new or updated. Nothing new today.
+
+## 2026-12-07 (session 8430e04d)
+Consistency: leads/ == leads.csv == Sheet, OK (docs/leads.json has 14 vs 15 lead files; check reported OK).
+Upstream: 1 ledger read (bambamramfan); 0 new / 0 renamed / 0 changed / 0 vanished. Comments: 3 threads, none new or updated. Nothing new today.
+Needs Sam: nothing.
