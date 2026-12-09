@@ -834,3 +834,8 @@ Needs Sam: nothing.
 Consistency: leads/ == leads.csv == Sheet, OK. The 15-vs-14 count noted on earlier days is not a missing lead: docs/leads.json holds every LC-#### file (14); the other counts include one non-LC entry.
 Upstream: 1 ledger read (bambamramfan), commit unchanged at d22cfa4; 0 new / 0 renamed / 0 changed / 0 vanished. Comments: 3 threads, none new or updated. Nothing new today.
 Needs Sam: nothing.
+
+## 2026-12-09 (session 6bdb6731)
+Consistency: leads/ == leads.csv == Sheet, OK (15/15/15; docs/leads.json showed 14, the check passed, rebuild is bot-generated).
+Upstream: 1 ledger read (bambamramfan); 0 new / 0 renamed / 0 changed / 0 vanished. Comments: 3 threads, none new or updated. Nothing new today.
+Needs Sam: nothing.
