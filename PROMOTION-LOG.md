@@ -839,3 +839,8 @@ Needs Sam: nothing.
 Consistency: leads/ == leads.csv == Sheet, OK (15/15/15; docs/leads.json showed 14, the check passed, rebuild is bot-generated).
 Upstream: 1 ledger read (bambamramfan); 0 new / 0 renamed / 0 changed / 0 vanished. Comments: 3 threads, none new or updated. Nothing new today.
 Needs Sam: nothing.
+
+## 2026-12-10 (session 824c95a3)
+Consistency: leads/ == leads.csv == docs/leads.json == Sheet, OK (counts of 15 include the EXAMPLE template; docs/leads.json omits it by design, hence 14).
+Upstream: 1 ledger read (bambamramfan); 0 new / 0 renamed / 0 changed / 0 vanished. Comments: 3 threads, none new or updated. Nothing new today.
+Needs Sam: nothing.
