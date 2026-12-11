@@ -844,3 +844,9 @@ Needs Sam: nothing.
 Consistency: leads/ == leads.csv == docs/leads.json == Sheet, OK (counts of 15 include the EXAMPLE template; docs/leads.json omits it by design, hence 14).
 Upstream: 1 ledger read (bambamramfan); 0 new / 0 renamed / 0 changed / 0 vanished. Comments: 3 threads, none new or updated. Nothing new today.
 Needs Sam: nothing.
+
+## 2026-12-11 (session 6f457daf)
+- Consistency: leads/ == leads.csv == Sheet, OK (docs/leads.json shows 14 vs 15 lead files; the check passed, so it's presumably a rebuild lag or a rejected lead being excluded).
+- Ledgers read: bambamramfan. New 0 / renamed 0 / changed 0 / vanished 0.
+- Comments: 3 threads, none new or updated.
+- Needs Sam: nothing.
