@@ -898,3 +898,9 @@ Needs Sam: nothing.
 - Ledgers read: bambamramfan. New 0 / renamed 0 / changed 0 / vanished 0. Comment threads: 3 total, none new or updated.
 - Nothing new today.
 - Needs Sam: nothing.
+
+## 2026-12-22 (session e9a62db4)
+- Consistency: leads/ == leads.csv == Sheet, OK (docs_leads_json count 14 vs 15, check exit 0).
+- Ledgers read: bambamramfan. New 0 / renamed 0 / changed 0 / vanished 0. Comments: 3 threads, none new or updated.
+- Nothing new today.
+- Needs Sam: nothing.
