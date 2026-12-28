@@ -935,3 +935,10 @@ Consistency: leads/ == leads.csv == Sheet, OK (docs/leads.json 14 vs 15 noted by
 Ledgers read: bambamramfan. Upstream unchanged (new 0 / renamed 0 / changed 0 / vanished 0). Comment threads: 3 total, none new or updated. Nothing to do.
 
 Needs Sam: nothing.
+
+## 2026-12-28 (session 2f7f45cc)
+
+Consistency: leads/ == leads.csv == Sheet, OK (docs/leads.json showed 14 vs 15 files; script reports OK).
+Ledgers read: bambamramfan. New 0 / renamed 0 / changed 0 / vanished 0. Comment threads: 3 total, none new or updated. Nothing new today.
+
+Needs Sam: nothing.
