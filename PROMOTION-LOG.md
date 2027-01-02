@@ -967,3 +967,8 @@ Needs Sam: nothing.
 - Ledgers read: bambamramfan. New 0 / renamed 0 / changed 0 / vanished 0. Comments: 3 threads, none new or updated.
 - Nothing new today.
 - Needs Sam: nothing.
+
+## 2027-01-02 (session 575bfc1e)
+Consistency: leads/ == leads.csv == Sheet, OK (15/15/15).
+Ledgers read: bambamramfan. Upstream new 0 / renamed 0 / changed 0 / vanished 0. Comment threads: 3 total, none new or updated. Nothing new today.
+Needs Sam: nothing.
