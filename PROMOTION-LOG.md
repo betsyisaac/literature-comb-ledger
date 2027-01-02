@@ -961,3 +961,9 @@ Needs Sam: nothing.
 - Ledgers read: bambamramfan. New 0 / renamed 0 / changed 0 / vanished 0. Comments: 3 threads, none new or updated.
 - Nothing new today.
 - Needs Sam: nothing.
+
+## 2027-01-01 (session f51ff13c)
+- Consistency: leads/ == leads.csv == Sheet, OK (docs/leads.json showed 14 vs 15 at check time; the check reported OK and the bot rebuild had just landed).
+- Ledgers read: bambamramfan. New 0 / renamed 0 / changed 0 / vanished 0. Comments: 3 threads, none new or updated.
+- Nothing new today.
+- Needs Sam: nothing.
